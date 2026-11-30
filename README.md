@@ -12,9 +12,9 @@ In June 2014, Code Spaces, a company offering cloud-hosted code repositories, wa
 
 2014 年 6 月，提供雲端程式碼儲存庫服務的 Code Spaces 遭受結合贖金要求的 DDoS 攻擊。攻擊者已取得控管該公司所有基礎架構 (包括備份) 的 AWS 主控台存取權。Code Spaces 開始執行事件應變後，攻擊者在約十二小時內刪除了正式環境資料、備份與主機設定，該公司最終無法繼續營運。
 
-This project treats the breach as a post-incident review and builds a risk register for a comparable SaaS provider running entirely on a single cloud account. The register identifies eight risks, scores each with a 5×5 likelihood and impact model, assigns treatment, controls, owners and review dates, and maps every control to ISO/IEC 27001:2022 Annex A and NIST CSF 2.0.
+This project treats the breach as a post-incident review and builds a risk register for a comparable SaaS provider running entirely on a single cloud account. The register identifies eight risks, scores each with a 5×5 likelihood and impact model, assigns treatment, controls, owners and review dates, and maps every control to ISO/IEC 27001:2022 Annex A and NIST CSF 2.0. Ratings are a portfolio assessment based on public reporting of the incident, not data from the company.
 
-本專題將此事件視為事後檢討，為一家完全運行於單一雲端帳號的同類型 SaaS 服務商建立風險登錄表。登錄表識別八項風險，以 5×5 可能性與衝擊模型評分，指定處理方式、控制措施、負責人與審查日期，並將每項控制對應至 ISO/IEC 27001:2022 附錄 A 與 NIST CSF 2.0。
+本專題將此事件視為事後檢討，為一家完全運行於單一雲端帳號的同類型 SaaS 服務商建立風險登錄表。登錄表識別八項風險，以 5×5 可能性與衝擊模型評分，指定處理方式、控制措施、負責人與審查日期，並將每項控制對應至 ISO/IEC 27001:2022 附錄 A 與 NIST CSF 2.0。風險評級為依據事件公開報導所做的作品集評估，並非來自該公司的資料。
 
 The register was developed in four versions. A five-risk baseline was translated into a bilingual version, reviewed for errors such as controls that did not match their risks and effectiveness ratings without evidence, and then expanded into the final register with scoring formulas and inherent and residual heat maps.
 
@@ -170,9 +170,9 @@ This project produced a post-incident risk register for a cloud-hosted service m
 
 本專題以 Code Spaces 入侵事件為原型，為雲端服務商建立事後風險登錄表。共識別並評估八項風險，其中七項在處理前評為高風險；在規劃的控制措施落實後，五項降為低風險，三項維持中風險並作為已接受的殘餘風險。
 
-The three highest inherent risks, each scored 20, explain why the incident ended the business. Console credentials without MFA allowed the takeover (R-01). One administrator account could delete every resource (R-02). Backups stored in the same account as production were deleted along with it (R-03). The recommended actions are phishing-resistant MFA with protected root credentials, role-based accounts with approval for destructive actions, and isolated, immutable backups that follow the 3-2-1 rule.
+The three highest inherent risks, each scored 20, are the ones that turned a breach into the end of the business. How the attacker obtained console access was never made public, so the register treats console access protected by a password alone as the entry risk (R-01). Once inside, a single administrator account could delete every resource (R-02), and backups held in the same account as production were deleted along with it (R-03). The recommended actions are phishing-resistant MFA with protected root credentials, role-based accounts with approval for destructive actions, and isolated, immutable backups that follow the 3-2-1 rule.
 
-三項固有風險最高的項目 (分數皆為 20) 說明了事件為何導致公司結束營運：主控台憑證未啟用 MFA 使攻擊者得以接管 (R-01)；單一管理員帳號可刪除所有資源 (R-02)；與正式環境存放於同一帳號的備份隨之遭到刪除 (R-03)。建議措施為搭配 root 憑證保護的抗釣魚 MFA、對破壞性操作設有核准機制的角色型帳號，以及遵循 3-2-1 原則的隔離且不可變更備份。
+三項固有風險最高的項目 (分數皆為 20)，正是讓一起入侵事件演變為公司結束營運的關鍵。攻擊者如何取得主控台存取權從未公開，因此登錄表將僅以密碼保護的主控台存取列為入侵風險 (R-01)；一旦遭入侵，單一管理員帳號即可刪除所有資源 (R-02)，而與正式環境位於同一帳號的備份也隨之遭到刪除 (R-03)。建議措施為搭配 root 憑證保護的抗釣魚 MFA、對破壞性操作設有核准機制的角色型帳號，以及遵循 3-2-1 原則的隔離且不可變更備份。
 
 The residual Medium risks are console takeover, dependence on a single cloud provider and a response plan that could provoke the attacker. These remain Medium because their impact stays high even when the likelihood falls, so each has a named owner who formally accepts the residual risk and reviews it every quarter.
 
@@ -185,9 +185,9 @@ The residual Medium risks are console takeover, dependence on a single cloud pro
 
 <h2>Security Insight｜安全洞察</h2>
 
-Code Spaces described its storage as fully redundant, but every copy of its data was reachable through one account. Redundancy only protects data when the copies are independent, and a backup that the same credentials can delete is just another copy of the same risk.
+Code Spaces described its storage as fully redundant, but every copy of its data was reachable through the same AWS control panel. Redundancy only protects data when the copies are independent, and a backup that the same credentials can delete is just another copy of the same risk.
 
-Code Spaces 宣稱其儲存架構具備完整備援，但所有資料副本都能透過同一個帳號存取。備援只有在副本彼此獨立時才能保護資料；能被相同憑證刪除的備份，只是同一風險的另一個副本。
+Code Spaces 宣稱其儲存架構具備完整備援，但所有資料副本都能透過同一個 AWS 控制台存取。備援只有在副本彼此獨立時才能保護資料；能被相同憑證刪除的備份，只是同一風險的另一個副本。
 
 The breach also shows how the shared responsibility model works in practice. AWS did not fail; the customer's choices about identity, privileges and backup location decided the outcome. Moving to the cloud transfers infrastructure operations, not accountability for how the account is secured.
 
