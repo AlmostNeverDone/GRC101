@@ -114,7 +114,7 @@ Code Spaces 入侵事件個案
 
 <p align="center">
 <b>Task 1: Risk Identification and Inherent Risk Scoring<br/> (風險識別與固有風險評分)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Risk Identification and Inherent Risk Scoring"/>
+<img src="https://i.imgur.com/xRrp3fS.jpeg" height="80%" width="80%" alt="Risk Identification and Inherent Risk Scoring"/>
 <br />
 * Identified eight risks from the breach across identity, backup, third-party resilience, monitoring, <br/>incident response, configuration and governance, recording each risk event separately from its cause.<br/>
 從事件中識別八項風險，涵蓋身分、備份、第三方韌性、監控、事件應變、組態與治理，<br/>並將每項風險事件與其原因分開記錄<br/>
@@ -124,7 +124,7 @@ Code Spaces 入侵事件個案
 <br />
 <br />
 <b>Task 2: Risk Treatment and Framework Mapping<br/> (風險處理與框架對應)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Risk Treatment and Framework Mapping"/>
+<img src="https://i.imgur.com/Docrgdl.jpeg" height="80%" width="80%" alt="Risk Treatment and Framework Mapping"/>
 <br />
 * Defined a treatment and specific controls for each risk, classifying each control as preventive, <br/>detective, corrective or directive.<br/>
 為每項風險制定處理方式與具體控制措施，並將控制分類為預防性、偵測性、矯正性或指導性<br/>
@@ -134,7 +134,7 @@ Code Spaces 入侵事件個案
 <br />
 <br />
 <b>Task 3: Residual Risk, Ownership and Review<br/> (殘餘風險、負責人與審查)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Residual Risk, Ownership and Review"/>
+<img src="https://i.imgur.com/cUOzGz4.jpeg" height="80%" width="80%" alt="Residual Risk, Ownership and Review"/>
 <br />
 * Set target residual ratings for each risk once its controls are in place; no risk remains High, <br/>and three remain Medium for the owner to accept.<br/>
 設定控制措施落實後的殘餘風險目標評級；所有風險皆已降至高風險以下，<br/>其中三項維持中風險，由風險負責人接受<br/>
@@ -144,14 +144,14 @@ Code Spaces 入侵事件個案
 <br />
 <br />
 <b>Task 4-1: Inherent Risk Heat Map<br/> (固有風險熱圖)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Inherent Risk Heat Map"/>
+<img src="https://i.imgur.com/oYDgcw4.jpeg" height="80%" width="80%" alt="Inherent Risk Heat Map"/>
 <br />
 * Built a 5×5 heat map with COUNTIFS formulas that update automatically when likelihood or impact <br/>ratings change; before treatment, all eight risks sit in the upper-right area.<br/>
 以 COUNTIFS 公式建立 5×5 熱圖，可隨可能性或衝擊評分變動自動更新；<br/>處理前八項風險全部集中於右上區域<br/>
 <br />
 <br />
 <b>Task 4-2: Residual Risk Heat Map<br/> (殘餘風險熱圖)</b><br/>
-<img src="截圖網址" height="80%" width="80%" alt="Residual Risk Heat Map"/>
+<img src="https://i.imgur.com/PsQwcr5.jpeg" height="80%" width="80%" alt="Residual Risk Heat Map"/>
 <br />
 * After treatment, the risks shift toward lower likelihood, showing that most controls reduce the chance of <br/>compromise while severe impact remains possible if a control fails.<br/>
 處理後風險移向較低的可能性，顯示多數控制措施降低的是遭入侵的機率，<br/>但若控制失效，仍可能造成嚴重衝擊<br/>
@@ -211,5 +211,6 @@ Reviewing the original register showed that a risk register can look complete an
 * [UniSQ] [CSC6711 Cloud Security](https://handbook-guide.unisq.edu.au/course/2026/CSC6711)<br/>
 * [ISO] [ISO/IEC 27001:2022 Information security management systems](https://www.iso.org/standard/27001)<br/>
 * [NIST] [The NIST Cybersecurity Framework (CSF) 2.0](https://doi.org/10.6028/NIST.CSWP.29)<br/>
-* [Case] Venezia, P. (2014); Constantin, L. (2014); Marks, H. (2014). Reporting and analysis of the Code Spaces breach<br/>
+* [InfoWorld] [Murder in the Amazon cloud (Venezia, 2014)](https://www.infoworld.com/article/2608076/murder-in-the-amazon-cloud.html)<br/>
+* [PCWorld] [Hacker puts 'full redundancy' code-hosting firm out of business (Constantin, 2014)](https://www.pcworld.com/article/2365602/hacker-puts-full-redundancy-codehosting-firm-out-of-business.html)<br/>
 <br/>
