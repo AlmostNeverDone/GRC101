@@ -16,9 +16,6 @@ This project treats the breach as a post-incident review and builds a risk regis
 
 本專題將此事件視為事後檢討，為一家完全運行於單一雲端帳號的同類型 SaaS 服務商建立風險登錄表。登錄表識別八項風險，以 5×5 可能性與衝擊模型評分，指定處理方式、控制措施、負責人與審查日期，並將每項控制對應至 ISO/IEC 27001:2022 附錄 A 與 NIST CSF 2.0。風險評級為依據事件公開報導所做的作品集評估，並非來自該公司的資料。
 
-The register was developed in four versions. A five-risk baseline was translated into a bilingual version, reviewed for errors such as controls that did not match their risks and effectiveness ratings without evidence, and then expanded into the final register with scoring formulas and inherent and residual heat maps.
-
-登錄表共歷經四個版本：先將五項風險的初版翻譯為英中對照版本，再檢查其中的錯誤，例如控制措施與風險不相符、缺乏證據卻評為有效等，最後擴充為具備評分公式與固有、殘餘風險熱圖的完整登錄表。
 
 <br/>
 
